@@ -1,0 +1,87 @@
+/* CÓDIGO 100% FINAL para: src/app/components/menu/menu.component.css */
+
+/* Regra para deixar o fundo do menu escuro */
+.offcanvas {
+  background-color: var(--sidebar-bg);
+}
+
+.offcanvas-header {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.offcanvas-header img {
+  max-width: 100px;
+  height: auto;
+}
+
+.offcanvas-body {
+  padding: 0;
+}
+
+.nav-link {
+  color: var(--sidebar-link-color);
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  background-color: var(--sidebar-hover-bg);
+  color: var(--text-color-strong);
+}
+
+.nav-link.active {
+  color: var(--sidebar-active-color);
+  font-weight: 700;
+  border-left-color: var(--sidebar-active-color);
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.navbar-toggler {
+  border-color: rgba(241, 245, 249, 0.3);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(241, 245, 249, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(96, 165, 250, 0.5);
+}
+
+/* Estilo para o ícone de 'Sair' (Logout) na barra superior */
+a.fa-right-from-bracket {
+  color: var(--text-color);
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a.fa-right-from-bracket:hover {
+  color: var(--ford-blue);
+}
+
+/* Estilo final para o botão de 'Sair' (Logout) */
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Cria um espaço entre o ícone e o texto */
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.logout-button:hover {
+  color: var(--ford-blue); /* Destaque azul ao passar o mouse */
+}
+
+/* Ajusta o tamanho do ícone dentro do botão */
+.logout-button i {
+  font-size: 1.2rem;
+}

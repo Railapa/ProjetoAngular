@@ -1,0 +1,118 @@
+/* src/app/components/login/login.component.css */
+
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.login-image-section {
+  flex: 1.2; /* Damos um pouco mais de espaço para a imagem */
+  background-image: url('https://www.ford.com.br/content/dam/Ford/website-assets/latam/br/nameplate/2023/nova-ranger/launch/fbr-nova-ranger-c728-ficha-tecnica-raptor.jpg/jcr:content/renditions/cq5dam.web.1440.1440.jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+.login-form-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--card-bg); /* Usa a variável de cor que definimos */
+  padding: 40px;
+}
+
+.form-wrapper {
+  max-width: 400px;
+  width: 100%;
+  text-align: center; /* Centraliza o logo e textos */
+}
+
+.ford-logo {
+  max-width: 120px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+p {
+  color: #777;
+  margin-bottom: 32px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left; /* Alinha labels e inputs à esquerda */
+}
+
+.input-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box; /* Garante que o padding não aumente o tamanho */
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--light-blue);
+  box-shadow: 0 0 0 3px rgba(42, 106, 201, 0.2);
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.options a {
+  color: var(--light-blue);
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--light-blue);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: var(--ford-blue); /* Usa a outra variável que criamos */
+}
+
+/* Responsividade para telas menores (celulares) */
+@media (max-width: 768px) {
+  .login-image-section {
+    display: none; /* Em telas pequenas, a imagem some */
+  }
+  .login-form-section {
+    justify-content: flex-start; /* Alinha o form no topo */
+    padding-top: 60px;
+  }
+}

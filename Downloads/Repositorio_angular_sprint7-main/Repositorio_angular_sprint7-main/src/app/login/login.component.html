@@ -1,0 +1,32 @@
+<div class="login-container">
+  <div class="login-image-section"></div>
+
+  <div class="login-form-section">
+    <div class="form-wrapper">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_logo_flat.svg/2560px-Ford_logo_flat.svg.png" alt="Ford Logo" class="ford-logo">
+      <h2>Bem-vindo de volta!</h2>
+      <p>Acesse o painel de dados do seu veículo.</p>
+
+      <form [formGroup]="loginForm" (ngSubmit)="fazerLogin($event)">
+        <div class="input-group">
+          <label for="username">Usuário</label>
+          <input id="username" type="text" placeholder="Digite seu usuário" formControlName="usuario">
+        </div>
+
+        <div class="input-group">
+          <label for="password">Sua Senha</label>
+          <input id="password" type="password" placeholder="Digite sua senha" formControlName="senha">
+        </div>
+
+        <div class="options">
+          <label>
+            <input type="checkbox"> Lembrar de mim
+          </label>
+          <a href="#">Esqueceu a senha?</a>
+        </div>
+
+        <button type="submit" class="login-button">Entrar</button>
+      </form>
+    </div>
+  </div>
+</div>

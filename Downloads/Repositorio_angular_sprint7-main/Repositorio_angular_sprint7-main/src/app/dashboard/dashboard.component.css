@@ -1,0 +1,107 @@
+/* Em: src/app/components/dashboard/dashboard.component.css */
+
+.dashboard-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.page-title {
+  color: var(--ford-blue);
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background-color: var(--card-bg); /* Cor de fundo do card */
+  border-radius: 12px;
+  border: 1px solid var(--border-color); /* Borda sutil */
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+  border-color: var(--light-blue); /* Destaque na borda ao passar o mouse */
+}
+
+.card-header {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-color); /* Texto mais sutil */
+  margin-bottom: 0.75rem;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+.card-body {
+  padding: 0;
+  display: flex;
+  align-items: baseline;
+  margin-top: auto;
+}
+
+.card-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-color-strong); /* Texto com mais destaque */
+  margin: 0;
+}
+
+.card-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-color);
+  margin-left: 0.5rem;
+}
+
+/* Centralizando a imagem e aplicando um filtro */
+.vehicle-display img {
+  border-radius: 12px;
+  background-color: #fff; /* Mantém um fundo branco para a imagem não ficar estranha */
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+}
+
+/* === CORREÇÃO DA TABELA E FORMULÁRIOS === */
+.vin-table-footer, .form-select, .form-control {
+  background-color: var(--card-bg); /* Fundo igual ao dos cards */
+  color: var(--text-color-strong); /* Cor do texto */
+  border: 1px solid var(--border-color); /* Borda sutil */
+}
+
+.vin-table-footer {
+  margin-top: 2rem;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.vin-table-footer th {
+  font-weight: 600;
+  color: var(--ford-blue); /* Título da tabela em azul */
+}
+
+.vin-table-footer th,
+.vin-table-footer td {
+  text-align: left;
+  padding: 1rem;
+}
+
+/* Ajusta as cores do dropdown (seta) */
+.form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%239ca3af' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}

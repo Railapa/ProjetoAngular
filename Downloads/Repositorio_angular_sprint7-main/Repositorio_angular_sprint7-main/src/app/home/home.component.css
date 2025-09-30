@@ -1,0 +1,77 @@
+/* CÓDIGO COMPLETO para: src/app/components/home/home.component.css */
+
+:host {
+  display: block;
+  height: calc(100vh - 60px); /* Ajusta a altura da página */
+}
+
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  text-align: left; /* Alinha o texto à esquerda */
+}
+
+.home-content {
+  flex: 1;
+  max-width: 550px;
+}
+
+.home-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--text-color-strong);
+  line-height: 1.2;
+}
+
+.home-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.home-cta-button {
+  display: inline-block;
+  background-color: var(--light-blue);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.home-cta-button:hover {
+  background-color: var(--ford-blue);
+  transform: translateY(-3px);
+}
+
+.home-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 768px) {
+  .home-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .home-title {
+    font-size: 2rem;
+  }
+}
